@@ -20,15 +20,8 @@
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode,html,css" />
-</p>
-
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Birick1&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Birick1&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode,html,css" />
 </p>
 
 ## 🔥 Contribution Streak
@@ -39,9 +32,16 @@
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
-</p>
+## 📌 Current Focus
+
+- Improving Python skills
+- Learning database management
+- Practicing SQL and PostgreSQL
+- Building real-world projects
+
+---
+
+<h3 align="center">Thanks for visiting my profile! ⭐</h3>
 
 <p align="center">
   <i>Keep learning. Keep building. Keep improving.</i>
